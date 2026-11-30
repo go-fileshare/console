@@ -3,16 +3,16 @@ module github.com/go-fileshare/console/e2e
 go 1.27.4
 
 require (
-	github.com/chromedp/chromedp v0.24.0
+	github.com/chromedp/chromedp v0.24.1
 	github.com/go-fileshare/console v0.3.5
 )
 
 require (
 	connectrpc.com/connect/v2 v2.0.2 // indirect
-	github.com/chromedp/cdproto v0.160.1 // indirect
-	github.com/go-authn/oidc v0.4.3 // indirect
-	github.com/go-authn/rp v0.2.0 // indirect
-	github.com/go-fileshare/portal v0.3.2 // indirect
+	github.com/chromedp/cdproto v0.160.12 // indirect
+	github.com/go-authn/oidc v0.7.0 // indirect
+	github.com/go-authn/rp v0.4.0 // indirect
+	github.com/go-fileshare/portal v0.4.0 // indirect
 	github.com/go-json-experiment/json v0.0.0-20260820222146-c27c302e5fc3 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
