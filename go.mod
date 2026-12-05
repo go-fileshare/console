@@ -4,8 +4,8 @@ go 1.27.4
 
 require (
 	connectrpc.com/connect/v2 v2.0.2
-	github.com/go-authn/oidc v0.8.1
-	github.com/go-authn/rp v0.6.0
+	github.com/go-authn/oidc v0.10.0
+	github.com/go-authn/rp v0.6.1
 	github.com/go-fileshare/portal v0.4.0
 	github.com/go-widgets/mvvm v0.15.0
 	github.com/go-widgets/mvvmtk v0.16.0
