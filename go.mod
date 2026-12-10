@@ -3,14 +3,14 @@ module github.com/go-fileshare/console
 go 1.27.4
 
 require (
-	connectrpc.com/connect/v2 v2.0.2
-	github.com/go-authn/oidc v0.8.1
-	github.com/go-authn/rp v0.6.0
+	connectrpc.com/connect/v2 v2.2.0
+	github.com/go-authn/oidc v0.13.1
+	github.com/go-authn/rp v0.8.1
 	github.com/go-fileshare/portal v0.4.0
 	github.com/go-widgets/mvvm v0.15.0
 	github.com/go-widgets/mvvmtk v0.16.0
 	github.com/go-widgets/painter v0.22.0
-	github.com/go-widgets/toolkit v0.418.0
+	github.com/go-widgets/toolkit v0.423.0
 	github.com/go-widgets/window v0.113.0
 	github.com/hashicorp/hcl/v2 v2.25.0
 	google.golang.org/protobuf v1.36.12
@@ -20,13 +20,14 @@ require (
 	github.com/agext/levenshtein v1.2.3 // indirect
 	github.com/apparentlymart/go-textseg/v15 v15.0.0 // indirect
 	github.com/apparentlymart/go-textseg/v17 v17.0.1 // indirect
+	github.com/coder/websocket v1.8.15 // indirect
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc // indirect
 	github.com/dsnet/compress v0.0.2-0.20230904184137-39efe44ab707 // indirect
 	github.com/ebitengine/purego v0.11.3 // indirect
-	github.com/go-authn/harden v0.1.0 // indirect
+	github.com/go-authn/harden v0.4.0 // indirect
 	github.com/go-crdt/crdt v0.59.0 // indirect
 	github.com/go-freedesktop/x11 v0.3.0 // indirect
-	github.com/go-gfx/gfx v0.42.0 // indirect
+	github.com/go-gfx/gfx v0.44.0 // indirect
 	github.com/go-gfx/gpu2d v0.11.0 // indirect
 	github.com/go-gfx/vulkan v0.2.1 // indirect
 	github.com/go-gtk/gtk4 v0.16.0 // indirect
@@ -41,7 +42,7 @@ require (
 	github.com/go-opentype/shape v0.7.0 // indirect
 	github.com/go-richdoc/richdoc v0.7.0 // indirect
 	github.com/go-simd/boxfilter v0.2.0 // indirect
-	github.com/go-simd/floats v0.42.0 // indirect
+	github.com/go-simd/floats v0.44.0 // indirect
 	github.com/go-typeset/bidi v0.3.1 // indirect
 	github.com/go-widgets/android v0.16.0 // indirect
 	github.com/go-widgets/gpupainter v0.4.0 // indirect
