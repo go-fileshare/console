@@ -3,13 +3,13 @@ module github.com/go-fileshare/console/e2e
 go 1.27.5
 
 require (
-	github.com/chromedp/chromedp v0.24.1
-	github.com/go-fileshare/console v0.3.5
+	github.com/chromedp/chromedp v0.25.0
+	github.com/go-fileshare/console v0.3.6
 )
 
 require (
 	connectrpc.com/connect/v2 v2.0.2 // indirect
-	github.com/chromedp/cdproto v0.160.12 // indirect
+	github.com/chromedp/cdproto v0.162.7 // indirect
 	github.com/go-authn/harden v0.1.0 // indirect
 	github.com/go-authn/oidc v0.8.1 // indirect
 	github.com/go-authn/rp v0.6.0 // indirect
